@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "products": [
+    {
+      "product_code": "SPACE-ANNUAL",
+      "product_name": "年度会员空间权益包",
+      "reward": {"mode": "fixed", "amount_fen": 60000},
+      "cap_fen": 240000,
+      "min_paid_fen": 100000
+    },
+    {
+      "product_code": "SPACE-EVENT",
+      "product_name": "产业活动联合承办包",
+      "reward": {"mode": "percentage", "rate_bp": 350},
+      "cap_fen": 180000,
+      "min_paid_fen": 50000
+    }
+  ],
+  "annual_tiers": [
+    {"min_count": 0, "max_count": 4, "multiplier_bp": 10000},
+    {"min_count": 5, "max_count": 9, "multiplier_bp": 11500},
+    {"min_count": 10, "max_count": null, "multiplier_bp": 13000}
+  ],
+  "benefits": {"points_per_fen": 2},
+  "protection_days": 90,
+  "clawback_days": 90,
+  "min_payout_fen": 10000
+}

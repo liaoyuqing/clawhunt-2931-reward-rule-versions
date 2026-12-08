@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "products": [
+    {
+      "product_code": "SPACE-ANNUAL",
+      "product_name": "年度会员空间权益包",
+      "reward": {"mode": "fixed", "amount_fen": 50000.0},
+      "cap_fen": 200000,
+      "min_paid_fen": 100000
+    }
+  ],
+  "annual_tiers": [
+    {"min_count": 0, "max_count": null, "multiplier_bp": 10000}
+  ],
+  "protection_days": 90,
+  "clawback_days": 90,
+  "min_payout_fen": 10000
+}
